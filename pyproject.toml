@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tileback"
+version = "1.0.0"
+description = "Mosaic tesserae inventory, grout mix reference and pattern area estimator."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "TileBack" }]
+keywords = ["mosaic", "tesserae", "grout", "cli"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "Programming Language :: Python :: 3",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+tileback = "tileback:main"
+
+[tool.setuptools]
+py-modules = ["tileback"]

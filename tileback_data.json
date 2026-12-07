@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "tesserae": [
+    {
+      "name": "Amber",
+      "color": "#C77B2E",
+      "size_mm": 10.0,
+      "quantity": 320
+    },
+    {
+      "name": "Basalt",
+      "color": "#3B3A3C",
+      "size_mm": 20.0,
+      "quantity": 180
+    },
+    {
+      "name": "Bone",
+      "color": "#E8E0CE",
+      "size_mm": 10.0,
+      "quantity": 240
+    },
+    {
+      "name": "Chalk White",
+      "color": "#F4F1E8",
+      "size_mm": 15.0,
+      "quantity": 400
+    },
+    {
+      "name": "Cobalt",
+      "color": "#0047AB",
+      "size_mm": 10.0,
+      "quantity": 250
+    },
+    {
+      "name": "Copper Patina",
+      "color": "#5C8A72",
+      "size_mm": 15.0,
+      "quantity": 90
+    },
+    {
+      "name": "Deep Teal",
+      "color": "#12525C",
+      "size_mm": 20.0,
+      "quantity": 140
+    },
+    {
+      "name": "Ivory",
+      "color": "#F0E6D2",
+      "size_mm": 20.0,
+      "quantity": 160
+    },
+    {
+      "name": "Light blue-grey",
+      "color": "#9BA9B4",
+      "size_mm": 10.0,
+      "quantity": 75
+    },
+    {
+      "name": "Moss",
+      "color": "#5B6E3C",
+      "size_mm": 15.0,
+      "quantity": 210
+    },
+    {
+      "name": "Ochre",
+      "color": "#C08A2E",
+      "size_mm": 20.0,
+      "quantity": 130
+    },
+    {
+      "name": "Poppy Red",
+      "color": "#B23A2E",
+      "size_mm": 10.0,
+      "quantity": 275
+    },
+    {
+      "name": "Rose Quartz",
+      "color": "#D8A7A0",
+      "size_mm": 15.0,
+      "quantity": 60
+    },
+    {
+      "name": "Rust Umber",
+      "color": "#7A4A2B",
+      "size_mm": 20.0,
+      "quantity": 110
+    },
+    {
+      "name": "Sea Glass",
+      "color": "#8FC1B5",
+      "size_mm": 15.0,
+      "quantity": 195
+    },
+    {
+      "name": "Slate Grey",
+      "color": "#6E7378",
+      "size_mm": 20.0,
+      "quantity": 150
+    },
+    {
+      "name": "Smalti Midnight",
+      "color": "#1E2A44",
+      "size_mm": 10.0,
+      "quantity": 500
+    },
+    {
+      "name": "Terracotta",
+      "color": "#B4653C",
+      "size_mm": 20.0,
+      "quantity": 120
+    },
+    {
+      "name": "Vanilla Onyx",
+      "color": "#EFE3C4",
+      "size_mm": 15.0,
+      "quantity": 85
+    },
+    {
+      "name": "Verdigris",
+      "color": "#3F8F7B",
+      "size_mm": 10.0,
+      "quantity": 165
+    }
+  ]
+}

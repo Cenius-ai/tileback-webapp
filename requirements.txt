@@ -1,0 +1,3 @@
+# Runtime dependencies: none - TileBack is standard library only.
+# Test-only dependency, pinned to the version the suite is verified against.
+pytest==9.1.1
