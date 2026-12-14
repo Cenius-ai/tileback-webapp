@@ -37,7 +37,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Run `./install.sh` once to install packages and populate demo data — the app is ready to use immediately after. The Full-stack app codebase (23 files) is self-contained — no external services needed to evaluate it. Top-level layout: `tests/`. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
+Run `./install.sh` once to install packages and populate demo data — the app is ready to use immediately after. The Full-stack app codebase (13 files) is self-contained — no external services needed to evaluate it. Top-level layout: `tests/`. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
 
 ## Usage guide
 
